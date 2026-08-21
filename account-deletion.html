@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حذف الحساب — منصة غراس</title>
+<style>
+  :root{
+    --bg:#F7F5F1; --surface:#FFFFFF; --ink:#23201B; --ink-2:#5C554B;
+    --muted:#938B7E; --accent:#1F6E5B; --line:#E4DFD6; --danger:#B23A48;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16140F; --surface:#1E1B15; --ink:#EDE7DA; --ink-2:#B8AF9E;
+           --muted:#8A8073; --accent:#7FB8A4; --line:#2E2A22; --danger:#E08492; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:"Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic","Amiri",serif;
+       line-height:1.9;font-size:17px}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+  header{border-bottom:2px solid var(--accent);padding-bottom:20px}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-size:13px;
+         padding:5px 13px;border-radius:999px}
+  h1{font-size:31px;margin:16px 0 6px}
+  h2{font-size:21px;margin:36px 0 10px;color:var(--accent)}
+  p,li{color:var(--ink-2)}
+  .updated{color:var(--muted);font-size:14px;margin:0}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+        padding:20px 24px;margin:22px 0}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0}
+  .steps li{counter-increment:s;position:relative;padding-inline-start:46px;margin:16px 0}
+  .steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:2px;
+    width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;
+    display:grid;place-items:center;font-size:15px;font-weight:700}
+  .mail{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+        padding:13px 30px;border-radius:11px;font-size:17px;margin:8px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:right;vertical-align:top}
+  th{background:rgba(31,110,91,.09);color:var(--ink)}
+  code{background:rgba(0,0,0,.06);padding:2px 7px;border-radius:5px;font-size:15px}
+  @media (prefers-color-scheme: dark){ code{background:rgba(255,255,255,.09)} }
+  a{color:var(--accent)}
+  ul{padding-inline-start:22px}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);
+         color:var(--muted);font-size:14px}
+  .en{direction:ltr;text-align:left}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<header>
+  <span class="badge">منصة غراس</span>
+  <h1>حذف الحساب والبيانات</h1>
+  <p class="updated">آخر تحديث: ١٨ أغسطس ٢٠٢٦</p>
+</header>
+
+<p>يمكنك في أي وقت طلب حذف حسابك في <strong>منصة غراس</strong> وكل البيانات
+المرتبطة به. هذه الصفحة تشرح الخطوات وما الذي يُحذَف ومتى.</p>
+
+<h2>كيف تطلب الحذف</h2>
+
+<div class="card">
+  <ol class="steps">
+    <li>أرسل رسالة من <strong>البريد الإلكتروني نفسه المسجَّل في حسابك</strong>
+        إلى <code>abdelrahmanhamdy320@gmail.com</code>.</li>
+    <li>اكتب في عنوان الرسالة: <code>طلب حذف حساب</code>.</li>
+    <li>سنتحقَّق من هويتك عبر بريدك المسجَّل، ثم ننفِّذ الحذف ونؤكِّده لك بالبريد.</li>
+  </ol>
+
+  <p style="text-align:center;margin-top:24px">
+    <a class="mail" href="mailto:abdelrahmanhamdy320@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8&body=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%D9%8A%20%D9%88%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%D9%8A%20%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D9%8B%D8%A7.">
+      إرسال طلب الحذف
+    </a>
+  </p>
+  <p style="text-align:center;color:var(--muted);font-size:14px;margin:0">
+    يفتح هذا الزر بريدك برسالة جاهزة.
+  </p>
+</div>
+
+<h2>ما الذي يُحذَف</h2>
+<table>
+  <tr><th>البيان</th><th>ماذا يحدث</th><th>المهلة</th></tr>
+  <tr><td>حساب الدخول (البريد وكلمة المرور)</td><td>يُحذَف نهائيًا</td><td>خلال ٣٠ يومًا</td></tr>
+  <tr><td>الاسم وبيانات الملف الشخصي</td><td>تُحذَف نهائيًا</td><td>خلال ٣٠ يومًا</td></tr>
+  <tr><td>صلاحية الوصول إلى المكتبة</td><td>تُلغى فورًا</td><td>فوري</td></tr>
+  <tr><td>التظليلات وموضع القراءة والإعدادات</td>
+      <td>محفوظة على جهازك — تُحذَف بإلغاء تثبيت التطبيق</td><td>فوري</td></tr>
+  <tr><td>الكتب المحمَّلة دون اتصال</td>
+      <td>محفوظة مشفَّرة على جهازك — تُحذَف بإلغاء تثبيت التطبيق</td><td>فوري</td></tr>
+</table>
+
+<div class="card">
+  <strong style="color:var(--danger)">تنبيه:</strong>
+  حذف الحساب إجراء <strong>نهائي لا يمكن التراجع عنه</strong>. بعد تنفيذه لن تتمكن
+  من الدخول إلى التطبيق أو الوصول إلى المكتبة، وستحتاج إلى حساب جديد من الإدارة إن
+  رغبت في العودة.
+</div>
+
+<h2>حذف البيانات المحفوظة على جهازك فقط</h2>
+<p>إن أردت مسح بياناتك المحلية دون حذف حسابك، أَلغِ تثبيت التطبيق، أو انتقل إلى
+<strong>إعدادات الجهاز ← التطبيقات ← منصة غراس ← التخزين ← مسح البيانات</strong>.
+هذا يمسح التظليلات والإعدادات والكتب المحمَّلة، ويُبقي حسابك قائمًا.</p>
+
+<h2>بيانات نحتفظ بها بعد الحذف</h2>
+<p>قد نحتفظ بسجلات محدودة جدًّا (مثل سجل المعاملة المالية إن وُجدت) عندما يُلزمنا
+القانون بذلك، ولمدة لا تتجاوز ما ينصّ عليه. هذه السجلات لا تُستخدم لأي غرض آخر.</p>
+
+<h2>التواصل</h2>
+<p>لأي استفسار حول الحذف: <a href="mailto:abdelrahmanhamdy320@gmail.com">abdelrahmanhamdy320@gmail.com</a><br>
+راجع أيضًا <a href="privacy-policy.html">سياسة الخصوصية</a>.</p>
+
+<hr style="margin:44px 0;border:0;border-top:1px solid var(--line)">
+
+<div class="en" lang="en" dir="ltr">
+  <h2>English — How to delete your account</h2>
+  <p>To delete your <strong>Gharas Platform</strong> account and all associated data,
+  email <a href="mailto:abdelrahmanhamdy320@gmail.com">abdelrahmanhamdy320@gmail.com</a>
+  <strong>from the email address registered to your account</strong>, with the
+  subject line <em>Account deletion request</em>. We verify your identity via that
+  address, delete the account, and confirm by email.</p>
+  <p><strong>Deleted:</strong> your login credentials, name and profile data are
+  permanently erased from our servers within <strong>30 days</strong>; library
+  access is revoked immediately.</p>
+  <p><strong>Stored on your device:</strong> highlights, reading position, settings
+  and downloaded books are local to your device and are removed when you uninstall
+  the app or clear its storage.</p>
+  <p><strong>Retained:</strong> only records we are legally required to keep (such as
+  a payment record, where applicable), for no longer than the law requires.</p>
+  <p>Account deletion is permanent and cannot be undone.</p>
+</div>
+
+<footer>
+  © ٢٠٢٦ منصة غراس — جميع الحقوق محفوظة.
+</footer>
+
+</div>
+</body>
+</html>
